@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(
+        135deg,
+        #060b1f,
+        #0a1028,
+        #111c3d
+    );
+
+    font-family:'Poppins',sans-serif;
+    color:white;
+}
+
+.container{
+    width:100%;
+    max-width:1000px;
+    padding:20px;
+}
+
+.quote-card{
+    position:relative;
+
+    min-height:600px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    padding:60px 50px;
+
+    background:rgba(255,255,255,0.03);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    border-radius:24px;
+
+    backdrop-filter:blur(10px);
+
+    overflow:hidden;
+}
+
+.quote-icon{
+    position:absolute;
+
+    top:20px;
+
+    font-size:220px;
+
+    color:rgba(255,215,0,0.08);
+
+    font-family:serif;
+
+    user-select:none;
+}
+
+.heading{
+    font-size:14px;
+
+    letter-spacing:5px;
+
+    color:#c7a86d;
+
+    margin-bottom:90px;
+
+    font-weight:400;
+}
+
+.quote{
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:3rem;
+
+    line-height:1.4;
+
+    max-width:800px;
+
+    color:#f7f1e5;
+
+    margin-bottom:70px;
+}
+
+.author{
+    color:#d58b6a;
+
+    font-size:1.2rem;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    margin-bottom:60px;
+
+    font-weight:500;
+}
+
+#newQuoteBtn{
+    padding:16px 40px;
+
+    border:none;
+
+    background:linear-gradient(
+        135deg,
+        #d9b35b,
+        #b88a2d
+    );
+
+    color:#071122;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    cursor:pointer;
+
+    border-radius:50px;
+
+    transition:0.3s;
+}
+
+#newQuoteBtn:hover{
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 10px 25px rgba(217,179,91,0.4);
+}
+
+#newQuoteBtn:active{
+    transform:scale(0.97);
+}
+
+/* to make it Responsive */
+@media(max-width:768px){
+
+    .quote{
+        font-size:2rem;
+    }
+
+    .quote-icon{
+        font-size:150px;
+    }
+
+    .author{
+        font-size:1rem;
+    }
+}
